@@ -1,0 +1,25 @@
+{
+  "Home": {
+    "title": "Gothic Genesis",
+    "tabTitle": "Genesis - Fanowski Gothic Prequel",
+    "description": "Fanowski prequel do Gothic II: Noc Kruka.",
+    "skip": "Przejdź do treści",
+    "language": "Wybierz język",
+    "about": {
+      "title": "O projekcie",
+      "intro": "<strong>Genesis</strong> to modyfikacja total conversion i zarazem prequel serii do gry <strong>Gothic 2: Noc Kruka</strong>. Jej akcja została osadzona w <strong>Górniczej Dolinie</strong> w czasach, tuż po powstaniu magicznej bariery. Minie przeszło dekada, nim do kolonii zostanie zrzucony znany wszystkim bezimienny skazaniec. W przypadku tej modyfikacji graczom przyjdzie śledzić wydarzenia z perspektywy jednego z uczestników wielkiego buntu. Jako członek formującej się społeczności więźniów zajmie się służbą dla sprawujących władzę w kolonii Magnatów, by piąć się coraz wyżej po szczeblach hierarchii aż na sam szczyt...",
+      "barrier": "Aby uniemożliwić więźniom ucieczkę, król wysłał swych najpotężniejszych magów, by ci otoczyli całą Górniczą Dolinę magiczną barierą. Niespodziewanie coś jednak zakłóciło delikatną strukturę zaklęcia i wszyscy włącznie z magami zostali uwięzieni pod magiczną kopułą. Więźniowie błyskawicznie wykorzystali moment konsternacji. Khorinis wraz ze wszystkimi swymi kopalniami miała znajdować się odtąd w rękach skazańców..."
+    },
+    "gallery": {
+      "title": "Zrzuty z gry",
+      "open": "Powiększ zrzut",
+      "preview": "Podgląd zrzutu z gry",
+      "close": "Zamknij podgląd",
+      "previous": "Poprzedni zrzut",
+      "next": "Następny zrzut",
+      "torchlight": "Postacie stoją nocą na skalistej drodze oświetlonej pochodniami.",
+      "forest": "Ścieżka prowadzi między gęstymi drzewami i skalnymi ścianami.",
+      "chamber": "Postać w ciemnej szacie stoi przed kamieniem pokrytym runami."
+    }
+  }
+}

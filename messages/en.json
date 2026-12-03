@@ -1,0 +1,25 @@
+{
+  "Home": {
+    "title": "Gothic Genesis",
+    "tabTitle": "Genesis - Fan-made Gothic Prequel",
+    "description": "A fan-made prequel to Gothic II: Night of the Raven.",
+    "skip": "Skip to content",
+    "language": "Choose a language",
+    "about": {
+      "title": "About",
+      "intro": "<strong>Genesis</strong> is a total conversion modification for <strong>Gothic II: Night of the Raven</strong>. Its story is set in the <strong>Valley of Mines</strong> shortly after the creation of the magical barrier. It will be over a decade before the well-known Nameless Hero is thrown into the colony. In this modification, players witness these events through the eyes of one of the many participants in the great uprising. As a member of the emerging prisoner society, he serves the ruling Ore Barons of the colony, climbing the ranks of the hierarchy all the way to the top...",
+      "barrier": "To prevent the prisoners from escaping, the king sent his most powerful mages to surround the entire Valley of Mines with a magical barrier. Unexpectedly, something disrupted the delicate structure of the spell, and everyone – including the mages - became trapped beneath the magical dome. The prisoners quickly seized the moment of confusion. From then on, Khorinis and all its mines were to be in the hands of the convicts..."
+    },
+    "gallery": {
+      "title": "Screenshots",
+      "open": "Enlarge screenshot",
+      "preview": "Screenshot preview",
+      "close": "Close preview",
+      "previous": "Previous screenshot",
+      "next": "Next screenshot",
+      "torchlight": "Characters stand on a rocky path lit by torches at night.",
+      "forest": "A path runs between dense trees and rock walls.",
+      "chamber": "A figure in a dark robe stands in front of a stone marked with runes."
+    }
+  }
+}
